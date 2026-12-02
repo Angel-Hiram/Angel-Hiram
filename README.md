@@ -1,3 +1,3 @@
 Hello! My name is Angel Luna, I am a 17 year old from Puerto Rico currently living in the United States. I started doing web development in 2023 as part of my vocational high school's Programming and Web Development program. After I graduate, I want to go to college to study cybersecurity.
 
-¡Hola! Mi nombre es Ángel Luna y tengo 17 años, soy de Puerto Rico y actualmente vivo en los Estados Unidos. Empecé en el desarrollo de páginas web en 2023 como parte del programa de Programación y Desarrollo Web de mi escuela vocacional. Después de graduarme, quiero ir a la universidad para estudiar ciberseguridad.
+¡Hola! Mi nombre es Angel Luna y tengo 17 años, soy de Puerto Rico y actualmente vivo en los Estados Unidos. Empecé en el desarrollo de páginas web en 2023 como parte del programa de Programación y Desarrollo Web de mi escuela vocacional. Después de graduarme, quiero ir a la universidad para estudiar ciberseguridad.
